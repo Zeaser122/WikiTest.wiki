@@ -1,6 +1,6 @@
 # Übersicht
 
-### Beschreibung:
+### Projekt Beschreibung:
 
 Das Projekt "**SymfonyPlayground**" dient als Spielwiese für Hobbyentwickler. Hier kann man sich austoben und nach belieben coden.
 
