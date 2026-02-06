@@ -1,4 +1,4 @@
-# P
+# Symfony Playground
 
 ### Projekt Beschreibung:
 
