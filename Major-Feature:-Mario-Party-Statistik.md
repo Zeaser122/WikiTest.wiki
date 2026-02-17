@@ -1,10 +1,9 @@
 # Mario Party Statistik
 
-### Feature Beschreibung: 
-
-Das Feature "**Mario Party Statistik**" ermöglicht es Usern die Ergebnisse des Spiels Mario Party Jamboree zu speichern und automatisch auszuwerten. 
-
-### Minor Features:
-- [Gesamt Ansicht](https://github.com/Zeaser122/WikiTest/wiki/Mario-Party-Statistik:-Ansicht:-Gesamt)
-- Einzelspieler Ansicht
-- Session Ansicht
+1. [Leaderboard Overview]()
+2. [Leaderboard Architecture and Data Flow]()
+3. [Leaderboard Data Model]()
+4. [Leaderboard Scoring Rules]()
+5. [Leaderboard UI Routes and Charts]()
+6. [Leaderboard Change Playbook]()
+7. [Leaderboard Known Issues and Risks]()
