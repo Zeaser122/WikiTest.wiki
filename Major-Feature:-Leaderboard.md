@@ -1,6 +1,6 @@
 # Mario Party Statistik
 
-1. [Leaderboard Overview]()
+1. [Leaderboard Overview](https://github.com/Zeaser122/WikiTest/wiki/Leaderboard-Overview)
 2. [Leaderboard Architecture and Data Flow]()
 3. [Leaderboard Data Model]()
 4. [Leaderboard Scoring Rules]()
