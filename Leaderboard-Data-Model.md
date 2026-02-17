@@ -12,6 +12,15 @@ erDiagram
   ExtraMPJStatWinners }o--o{ Player : category_winners
 ```
 
+## Diagram Legend
+
+- `||` = exactly one
+- `o|` = zero or one (optional one)
+- `|{` = one or more
+- `o{` = zero or more
+- `A ||--o{ B` means one `A` can have many `B`
+- `A }o--|| B` means many `A` can point to one `B`
+
 ## Key Entities and Fields
 
 ### Session (`src/Entity/Session.php`)
