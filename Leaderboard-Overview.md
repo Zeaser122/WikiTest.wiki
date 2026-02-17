@@ -16,18 +16,44 @@ It calculates points from game placement, applies bonus points from extra statis
 
 ```mermaid
 flowchart TD
-  A[GET /] --> B[HomeController::index]
-  B --> C[YearSelectType form]
-  B --> D[SessionRepository::findByYear]
-  D --> E[Session list]
-  B --> F[calculateScoreTable]
-  B --> G[getLastPlayedAt]
-  B --> H[calculateDeltas]
-  B --> I[sortScoreTable]
-  B --> J[qualified/unqualified split]
-  B --> K[render templates/home/index.html.twig]
-  K --> L[window.stackData + countdown]
-  L --> M[assets/app.js renders charts]
+  A[GET /]
+
+  subgraph Controller
+    B[HomeController::index]
+    C[YearSelectType form]
+    F[calculateScoreTable]
+    G[getLastPlayedAt]
+    H[calculateDeltas]
+    I[sortScoreTable]
+    J[qualified/unqualified split]
+  end
+
+  subgraph Database
+    D[SessionRepository::findByYear]
+    E[(Session list)]
+  end
+
+  subgraph Template
+    K[render templates/home/index.html.twig]
+  end
+
+  subgraph JavaScript
+    L[window.stackData + countdown]
+    M[assets/app.js renders charts]
+  end
+
+  A --> B
+  B --> C
+  B --> D
+  D --> E
+  B --> F
+  B --> G
+  B --> H
+  B --> I
+  B --> J
+  B --> K
+  K --> L
+  L --> M
 ```
 
 ## Core Behavior Summary
